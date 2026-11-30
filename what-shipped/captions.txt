@@ -1,0 +1,32 @@
+70-chair-devlogs
+Which chair was made with power tools?
+Can I read their devlogs?
+
+71-doorstop
+Three weeks. Twelve perfect joints. No screws.
+Is that my doorstop?
+That’s the box for it.
+
+72-unity-door
+Our Unity door has twelve hand-cut Japanese joints.
+Players have been climbing in through the window since March.
+
+73-anniversary-bug
+Our AI-free bug fix is almost ready.
+In the meantime, the bug has turned one.
+
+74-shipped-tuesday
+They used AI and shipped on Tuesday.
+I spent Wednesday explaining why it doesn’t count.
+
+75-save-file
+Every line of our Unity save system was written by hand.
+Lovely. Where’s my save?
+
+76-multiplayer-lunch
+Their AI-assisted multiplayer was working by lunch.
+I’m still naming the branch.
+
+77-unskippable-credits
+Nobody asked if I wrote every line myself.
+So I made the credits unskippable.
