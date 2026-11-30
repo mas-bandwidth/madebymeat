@@ -2,7 +2,7 @@
 
 A series of social posters about AI purity tests in indie games. The running joke is a developer who demands to know who wrote every line of someone else’s game, right up until the conversation reaches their own copy of Unity.
 
-[Latest Unity posters](handmade-unity/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
+[Latest Unity posters](unity-math/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
 
 [Original controller reference](references/original-meat-controller.png) · [Alternate poster generations](archive/alternate-generations/) · [Campaign brief and copy notebook](creative-brief.md)
 
@@ -24,6 +24,7 @@ A series of social posters about AI purity tests in indie games. The running jok
 | 49–52 | [Player reviews](player-reviews/) | A blind playtest, a hand-drawn pebble, a refund, and a missing volume slider |
 | 53–55 | [Who wrote the engine?](who-wrote-the-engine/) | The Unity splash screen, Add Component, and a press interview with the default cube |
 | 56–58 | [Handmade in Unity](handmade-unity/) | The embroidered controller, lighting dimmer, and [Bresenham’s algorithm poster](handmade-unity/58-draw-the-line.png). [Download the three PNGs](handmade-unity/handmade-unity.zip) |
+| 59–61 | [Unity math](unity-math/) | The textbook laptop stand, quaternion button, and identical matrix receipts. [Download the three posters](unity-math/unity-math.zip) |
 
 ## Continuing the series
 
@@ -31,4 +32,4 @@ Put **MADE BY MEAT** on every card. Give each poster one visual gag and enough r
 
 Start with the numbered PNGs and the prompt file in the closest series folder. The launch set lives at the repository root. Most folders also contain a ready-to-download ZIP or a preview. The [Big Walk post](big-walk/post.txt) and [Unity frog post](indie-purity/post.txt) have standalone captions. Keep invented dialogue in the voice of a fictional narrator. Source notes for the named-game riffs are in the [showcase prompts](unity-indie-showcase/generation-prompts.txt).
 
-For the next batch, continue at 59, give each file a short descriptive name, and save the final art and generation prompts together.
+For the next batch, continue at 62, give each file a short descriptive name, and save the final art and generation prompts together.
