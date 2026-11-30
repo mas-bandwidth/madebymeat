@@ -2,6 +2,8 @@
 
 A series of social posters about AI purity tests in indie games. The running joke is a developer who demands to know who wrote every line of someone else’s game, right up until the conversation reaches their own copy of Unity.
 
+The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–81, including the other candidates and alternate versions.
+
 [Latest joinery posters](no-nails/) · [Previous eight candidates](what-shipped/) · [First 56 Bluesky selections](selections/bluesky-first-56.tsv) · [Unity math posters](unity-math/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
 
 [Original controller reference](references/original-meat-controller.png) · [Alternate poster generations](archive/alternate-generations/) · [Campaign brief and copy notebook](creative-brief.md)
