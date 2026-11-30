@@ -1,0 +1,8 @@
+63 · By hand
+I wrote my own editor. Someone asked what I wrote it in. Comments are now closed.
+
+64 · Found sand
+Small delay on the farming sim. The silicon mine is an actual mine.
+
+65 · The next floor
+I use Unity. You use AI. The guy writing assembly has asked us both to leave.
