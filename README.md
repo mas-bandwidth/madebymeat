@@ -44,7 +44,7 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 78–81 | [It’s not art if it uses nails](no-nails/) | A programmer chisels his first joint while the power-tool crew has finished a stack of frames. [Download the four posters](no-nails/made-by-meat-no-nails.zip) |
 | 82–96 | [Mind and muscle](mind-and-muscle/) | Posters on artisanal walking, cycling talent, amplification, human knowledge, rote work, a shorter workweek, and a fighter jet reviewed as a chicken coop. [Preview all fifteen](mind-and-muscle/preview.jpg) · [Download shareable JPEGs](mind-and-muscle/made-by-meat-social.zip) |
 | 97–99 | [Off the clock](off-the-clock/) | The developer from the hammock hears what AI can do about bugs, inventories, and item IDs. [Preview the three posters](off-the-clock/preview.jpg) · [Download the JPEGs](off-the-clock/made-by-meat-off-the-clock.zip) |
-| 100 | [Horse to water](horse-to-water/100-horse-to-water.jpg) | A horse leaves the trough untouched to comment on the original meat-controller poster. [Full-resolution PNG](horse-to-water/100-horse-to-water.png) · [ImageGen prompt](horse-to-water/generation-prompt.txt) |
+| 100 | [Horse to water](horse-to-water/100-horse-to-water.jpg) | A horse passes up a full trough for a canvas feed bag marked “AI slop.” [Full-resolution PNG](horse-to-water/100-horse-to-water.png) · [ImageGen prompt](horse-to-water/generation-prompt.txt) |
 
 ## Continuing the series
 
