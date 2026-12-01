@@ -46,7 +46,7 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 97–99 | [Off the clock](off-the-clock/) | The developer from the hammock hears what AI can do about bugs, inventories, and item IDs. [Preview the three posters](off-the-clock/preview.jpg) · [Download the JPEGs](off-the-clock/made-by-meat-off-the-clock.zip) |
 | 100 | [Horse to water](horse-to-water/100-horse-to-water.jpg) | A horse passes up a full trough for a canvas feed bag marked “AI slop.” [Full-resolution PNG](horse-to-water/100-horse-to-water.png) · [ImageGen prompt](horse-to-water/generation-prompt.txt) |
 | 101 | [Using oranges is cheating!](blood-from-a-stone/101-using-oranges.jpg) | One developer hand-presses a stone while the hammock guy enjoys his orange juice. [Full-resolution PNG](blood-from-a-stone/101-using-oranges.png) · [ImageGen prompts](blood-from-a-stone/generation-prompts.txt) |
-| 102 | [If AI does all the work](productivity/102-so-tired.jpg) | A happily exhausted programmer shows off a steep climb in features shipped per week. A riff on Jevons paradox. [Full-resolution PNG](productivity/102-so-tired.png) · [ImageGen prompts](productivity/generation-prompts.txt) |
+| 102 | [If AI does all the work](productivity/102-so-tired.jpg) | A happily exhausted programmer shows off a bar chart of weekly output that starts flat and then doubles repeatedly. A riff on Jevons paradox. [Full-resolution PNG](productivity/102-so-tired.png) · [ImageGen prompts](productivity/generation-prompts.txt) |
 
 ## Continuing the series
 
