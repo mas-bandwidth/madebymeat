@@ -2,7 +2,7 @@
 
 A series of social posters about AI purity tests in indie games. The running joke is a developer who demands to know who wrote every line of someone else’s game, right up until the conversation reaches their own copy of Unity.
 
-The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–116, including the other candidates and alternate versions.
+The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–119, including the other candidates and alternate versions.
 
 [Off the clock](off-the-clock/) · [Mind and muscle](mind-and-muscle/) · [Joinery posters](no-nails/) · [Previous eight candidates](what-shipped/) · [First 56 Bluesky selections](selections/bluesky-first-56.tsv) · [Unity math posters](unity-math/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
 
@@ -58,9 +58,12 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 111 | [C’mon TARS!](docking-scene/111-cmon-tars.jpg) | A developer hammering the keys in 2016 takes the docking controls alongside TARS in 2026. [PNG](docking-scene/111-cmon-tars.png) · [ImageGen prompt](docking-scene/generation-prompt.txt) |
 | 112 | [AI has finally got programmers interested in the quality of generated code.](compiler-output/112-generated-code-quality.jpg) | A programmer compares AI-generated source code on one screen with compiler output on the other. [PNG](compiler-output/112-generated-code-quality.png) · [ImageGen prompt](compiler-output/112-generation-prompt.txt) |
 | 113 | [Can you give me a hat wobble?](hat-wobble/113-hat-wobble-2016-2026.jpg) | In 2016, the developer animates a ranger in a traditional game editor. In 2026, he asks for the hat wobble over coffee. [PNG](hat-wobble/113-hat-wobble-2016-2026.png) · [Original single-shot version](hat-wobble/113-hat-wobble.jpg) · [ImageGen prompt](hat-wobble/generation-prompt.txt) |
-| 114 | [List of game studios who don’t use 3DS Max](tool-directory/114-no-3ds-max.jpg) | A single curling paper list names six fictional Blender studios. [PNG](tool-directory/114-no-3ds-max.png) · [ImageGen prompt](tool-directory/generation-prompt.txt) |
+| 114 | [List of studios that don’t use 3DS Max](tool-directory/114-no-3ds-max.jpg) | A scroll of fictional studios starts with Neckbeards Inc. and ends out of sight. “We use Blender!” runs across the pink footer. [PNG](tool-directory/114-no-3ds-max.png) · [ImageGen prompt](tool-directory/generation-prompt.txt) |
 | 115 | [Zero–zero](disclosure/115-zero-zero.jpg) | Two counters on a pristine scoreboard show how many AI games a critic has to buy and how many votes he gets on the developer’s tools. Both read zero. [PNG](disclosure/115-zero-zero.png) · [ImageGen prompts](disclosure/generation-prompts.txt) |
 | 116 | [Tell us about your AI workflow](disclosure/116-dunk-tank.jpg) | An empty transparent dunk tank sits under a studio light, waiting for the first developer to volunteer. [PNG](disclosure/116-dunk-tank.png) · [ImageGen prompts](disclosure/generation-prompts.txt) |
+| 117 | [Player two](disclosure/117-player-two.jpg) | A second player answers for themselves. [PNG](disclosure/117-player-two.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [The Alters column](https://aftermath.site/the-alters-ai-controversy/) |
+| 118 | [Take 38](disclosure/118-take-38.jpg) | A developer is still iterating on take 38. [PNG](disclosure/118-take-38.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Tomb Raider column](https://aftermath.site/tomb-raider-ai/) |
+| 119 | [Rimshot](disclosure/119-rimshot.jpg) | A rimshot answers a prediction about comedy. [PNG](disclosure/119-rimshot.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Google column](https://aftermath.site/google-ai-video-games/) |
 
 ## Continuing the series
 
@@ -68,4 +71,4 @@ Put **MADE BY MEAT** on every card. Give each poster one visual gag and enough r
 
 Start with the numbered PNGs and the prompt file in the closest series folder. The launch set lives at the repository root. Most folders also contain a ready-to-download ZIP or a preview. The [Big Walk post](big-walk/post.txt) and [Unity frog post](indie-purity/post.txt) have standalone captions. Keep invented dialogue in the voice of a fictional narrator. Source notes for the named-game riffs are in the [showcase prompts](unity-indie-showcase/generation-prompts.txt).
 
-For the next batch, continue at 117, give each file a short descriptive name, and save the final art and generation prompts together.
+For the next batch, continue at 120, give each file a short descriptive name, and save the final art and generation prompts together.
