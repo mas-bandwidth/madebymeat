@@ -2,7 +2,7 @@
 
 A series of social posters about AI purity tests in indie games. The running joke is a developer who demands to know who wrote every line of someone else’s game, right up until the conversation reaches their own copy of Unity.
 
-The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–129, including the other candidates and alternate versions.
+The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–130, including the other candidates and alternate versions.
 
 [Off the clock](off-the-clock/) · [Mind and muscle](mind-and-muscle/) · [Joinery posters](no-nails/) · [Previous eight candidates](what-shipped/) · [First 56 Bluesky selections](selections/bluesky-first-56.tsv) · [Unity math posters](unity-math/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
 
@@ -74,6 +74,7 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 127 | [Closet award](disclosure/127-closet-award.jpg) | A gold controller trophy sits in a closet with a brass doorknob. A Pride rainbow above the MADE BY MEAT mark honors LGBT game developers. [PNG](disclosure/127-closet-award.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Aftermath column](https://aftermath.site/ai-disclosure-policy-steam-pc-games/) |
 | 128 | [True Scotsman](disclosure/128-true-scotsman.jpg) | A hand adds an exception to the REAL GAME plaque while the arcade game is running. [PNG](disclosure/128-true-scotsman.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Aftermath column](https://aftermath.site/itch-ai-games-pc-slop/) |
 | 129 | [Proudly and publicly](disclosure/129-proudly-and-publicly.jpg) | Two quotes from Luke Plunkett on AI disclosure and AI art iteration, above a pink footer. [PNG](disclosure/129-proudly-and-publicly.png) · [ImageGen prompt](disclosure/generation-prompts.txt) · [Steam column](https://aftermath.site/ai-disclosure-policy-steam-pc-games/) · [1666: Amsterdam column](https://aftermath.site/1666-amsterdam-ai-game/) |
+| 130 | [Big Walk, side by side](disclosure/130-big-walk-quotes.jpg) | Luke Plunkett’s criticism of Larian’s AI use sits beside his praise for Big Walk. House House describes the rendering fix in its statement. [PNG](disclosure/130-big-walk-quotes.png) · [ImageGen prompt](disclosure/generation-prompts.txt) · [Larian column](https://aftermath.site/larian-ceo-ai-art-baldurs-gate-3-divinity/) · [Big Walk article](https://aftermath.site/big-walk-ai-igf-jurors-controversy/) |
 
 ## Continuing the series
 
@@ -81,4 +82,4 @@ Put **MADE BY MEAT** on every card. Give each poster one visual gag and enough r
 
 Start with the numbered PNGs and the prompt file in the closest series folder. The launch set lives at the repository root. Most folders also contain a ready-to-download ZIP or a preview. The [Big Walk post](big-walk/post.txt) and [Unity frog post](indie-purity/post.txt) have standalone captions. Keep invented dialogue in the voice of a fictional narrator. Source notes for the named-game riffs are in the [showcase prompts](unity-indie-showcase/generation-prompts.txt).
 
-For the next batch, continue at 130, give each file a short descriptive name, and save the final art and generation prompts together.
+For the next batch, continue at 131, give each file a short descriptive name, and save the final art and generation prompts together.
