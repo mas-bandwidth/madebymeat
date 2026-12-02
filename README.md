@@ -57,7 +57,7 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 110 | [AI generated code? OUTRAGE!](compiler-output/110-outrage-ship-it.jpg) | Three angry game developers hold up cardboard protest signs. “Compiler generates code? SHIP IT!” runs beneath them. [PNG](compiler-output/110-outrage-ship-it.png) · [ImageGen prompt](compiler-output/110-generation-prompt.txt) |
 | 111 | [C’mon TARS!](docking-scene/111-cmon-tars.jpg) | A developer hammering the keys in 2016 takes the docking controls alongside TARS in 2026. [PNG](docking-scene/111-cmon-tars.png) · [ImageGen prompt](docking-scene/generation-prompt.txt) |
 | 112 | [AI has finally got programmers interested in the quality of generated code.](compiler-output/112-generated-code-quality.jpg) | A programmer compares AI-generated source code on one screen with compiler output on the other. [PNG](compiler-output/112-generated-code-quality.png) · [ImageGen prompt](compiler-output/112-generation-prompt.txt) |
-| 113 | [NUDE. TAYNE.](hat-wobble/113-hat-wobble.jpg) | In a *Celery Man* homage, a developer at a beige workstation directs his digital double. “Can you give me a hat wobble?” [PNG](hat-wobble/113-hat-wobble.png) · [ImageGen prompt](hat-wobble/generation-prompt.txt) |
+| 113 | [Can you give me a hat wobble?](hat-wobble/113-hat-wobble.jpg) | A developer asks for an animation change while working on a park ranger in a forest level. [PNG](hat-wobble/113-hat-wobble.png) · [ImageGen prompt](hat-wobble/generation-prompt.txt) |
 
 ## Continuing the series
 
