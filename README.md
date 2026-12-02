@@ -2,7 +2,7 @@
 
 A series of social posters about AI purity tests in indie games. The running joke is a developer who demands to know who wrote every line of someone else’s game, right up until the conversation reaches their own copy of Unity.
 
-The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–103, including the other candidates and alternate versions.
+The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–105, including the other candidates and alternate versions.
 
 [Off the clock](off-the-clock/) · [Mind and muscle](mind-and-muscle/) · [Joinery posters](no-nails/) · [Previous eight candidates](what-shipped/) · [First 56 Bluesky selections](selections/bluesky-first-56.tsv) · [Unity math posters](unity-math/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
 
@@ -48,6 +48,8 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 101 | [Using oranges is cheating!](blood-from-a-stone/101-using-oranges.jpg) | One developer hand-presses a stone while the hammock guy enjoys his orange juice. [Full-resolution PNG](blood-from-a-stone/101-using-oranges.png) · [ImageGen prompts](blood-from-a-stone/generation-prompts.txt) |
 | 102 | [If AI does all the work](productivity/102-so-tired.jpg) | A happily exhausted programmer shows off a bar chart of weekly output that starts flat and then doubles repeatedly. A riff on Jevons paradox. [Full-resolution PNG](productivity/102-so-tired.png) · [ImageGen prompts](productivity/generation-prompts.txt) |
 | 103 | [Artistic taste](artistic-taste/103-artistic-taste.jpg) | A mime fears for the future of artists while another artist chooses between two compositions. [Full-resolution PNG](artistic-taste/103-artistic-taste.png) · [ImageGen prompt](artistic-taste/generation-prompt.txt) |
+| 104 | [Compiler output](compiler-output/104-compiler-output.jpg) | One programmer marks the source in red while his compiler output sits in its original shrink-wrap. [Full-resolution PNG](compiler-output/104-compiler-output.png) · [ImageGen prompt](compiler-output/generation-prompt.txt) |
+| 105 | [So your code is pretty](pretty-code/105-pretty-code.jpg) | A framed listing and a test report with three red results. [Full-resolution PNG](pretty-code/105-pretty-code.png) · [ImageGen prompt](pretty-code/generation-prompt.txt) |
 
 ## Continuing the series
 
@@ -55,4 +57,4 @@ Put **MADE BY MEAT** on every card. Give each poster one visual gag and enough r
 
 Start with the numbered PNGs and the prompt file in the closest series folder. The launch set lives at the repository root. Most folders also contain a ready-to-download ZIP or a preview. The [Big Walk post](big-walk/post.txt) and [Unity frog post](indie-purity/post.txt) have standalone captions. Keep invented dialogue in the voice of a fictional narrator. Source notes for the named-game riffs are in the [showcase prompts](unity-indie-showcase/generation-prompts.txt).
 
-For the next batch, continue at 104, give each file a short descriptive name, and save the final art and generation prompts together.
+For the next batch, continue at 106, give each file a short descriptive name, and save the final art and generation prompts together.
