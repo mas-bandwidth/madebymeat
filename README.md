@@ -2,7 +2,7 @@
 
 A series of social posters about AI purity tests in indie games. The running joke is a developer who demands to know who wrote every line of someone else’s game, right up until the conversation reaches their own copy of Unity.
 
-The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–121, including the other candidates and alternate versions.
+The finished [Bluesky thread](https://bsky.app/profile/mas-bandwidth.bsky.social/post/3n3klw6k37s2m) contains **64 selected posters**. The [final selection index](selections/bluesky-final-64.tsv) matches each post, in order, to its archived artwork. The catalog below covers cards 01–124, including the other candidates and alternate versions.
 
 [Off the clock](off-the-clock/) · [Mind and muscle](mind-and-muscle/) · [Joinery posters](no-nails/) · [Previous eight candidates](what-shipped/) · [First 56 Bluesky selections](selections/bluesky-first-56.tsv) · [Unity math posters](unity-math/) · [Original campaign preview](campaign-preview.jpg) · [Meat controller with the “So you know it’s good” tagline](made-by-meat-so-you-know-its-good.png)
 
@@ -65,7 +65,10 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 118 | [Take 38](disclosure/118-take-38.jpg) | A developer is still iterating on take 38. [PNG](disclosure/118-take-38.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Tomb Raider column](https://aftermath.site/tomb-raider-ai/) |
 | 119 | [Rimshot](disclosure/119-rimshot.jpg) | A rimshot answers a prediction about comedy. [PNG](disclosure/119-rimshot.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Google column](https://aftermath.site/google-ai-video-games/) |
 | 120 | [Manual merges](disclosure/120-manual-merges.jpg) | A Git graph stands beside the developer’s count for 2026. Glenn selected this version. [PNG](disclosure/120-manual-merges.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Larian column](https://aftermath.site/larian-ceo-ai-art-baldurs-gate-3-divinity/) |
-| 121 | [Sad knight](disclosure/121-sad-knight.jpg) | A dejected knight holds his helmet. A thick pink arrow leads from “Show me” to the hip just below it. [PNG](disclosure/121-sad-knight.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Larian column](https://aftermath.site/larian-ceo-ai-art-baldurs-gate-3-divinity/) |
+| 121 | [Warning label](disclosure/121-warning-label.jpg) | A removable warning sticker covers the game’s whole box. [PNG](disclosure/121-warning-label.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Aftermath column](https://aftermath.site/ai-disclosure-policy-steam-pc-games/) |
+| 122 | [First level](disclosure/122-first-level.jpg) | A first-time developer finishes a graybox level and wonders who deserves an apology. [PNG](disclosure/122-first-level.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Aftermath column](https://aftermath.site/unity-spark-ai-google/) |
+| 123 | [How’s the steering?](disclosure/123-steering.jpg) | A yellow arcade wheel gives the player a question about Crazy Taxi. [PNG](disclosure/123-steering.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Aftermath column](https://aftermath.site/crazy-taxi-ai-preview/) |
+| 124 | [No vegan superpowers!](disclosure/124-no-vegan-superpowers.jpg) | A jeweler’s loupe inspects a game cartridge’s accordion-folded ingredients list. The quotation comes from Aftermath’s published description of Luke Plunkett’s column. [PNG](disclosure/124-no-vegan-superpowers.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Aftermath column](https://aftermath.site/the-alters-ai-controversy/) |
 
 ## Continuing the series
 
@@ -73,4 +76,4 @@ Put **MADE BY MEAT** on every card. Give each poster one visual gag and enough r
 
 Start with the numbered PNGs and the prompt file in the closest series folder. The launch set lives at the repository root. Most folders also contain a ready-to-download ZIP or a preview. The [Big Walk post](big-walk/post.txt) and [Unity frog post](indie-purity/post.txt) have standalone captions. Keep invented dialogue in the voice of a fictional narrator. Source notes for the named-game riffs are in the [showcase prompts](unity-indie-showcase/generation-prompts.txt).
 
-For the next batch, continue at 122, give each file a short descriptive name, and save the final art and generation prompts together.
+For the next batch, continue at 125, give each file a short descriptive name, and save the final art and generation prompts together.
