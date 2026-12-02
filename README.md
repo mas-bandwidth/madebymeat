@@ -65,7 +65,7 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 118 | [Take 38](disclosure/118-take-38.jpg) | A developer is still iterating on take 38. [PNG](disclosure/118-take-38.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Tomb Raider column](https://aftermath.site/tomb-raider-ai/) |
 | 119 | [Rimshot](disclosure/119-rimshot.jpg) | A rimshot answers a prediction about comedy. [PNG](disclosure/119-rimshot.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Google column](https://aftermath.site/google-ai-video-games/) |
 | 120 | [Manual merges](disclosure/120-manual-merges.jpg) | A Git graph stands beside the developer’s count for 2026. Glenn selected this version. [PNG](disclosure/120-manual-merges.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Larian column](https://aftermath.site/larian-ceo-ai-art-baldurs-gate-3-divinity/) |
-| 121 | [Sad knight](disclosure/121-sad-knight.jpg) | A crying low-poly knight looks back at the pink arrow pointing at his armored backside. [PNG](disclosure/121-sad-knight.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Larian column](https://aftermath.site/larian-ceo-ai-art-baldurs-gate-3-divinity/) |
+| 121 | [Sad knight](disclosure/121-sad-knight.jpg) | A dejected low-poly knight holds his helmet while a fine pink line curves from the punchline toward his hip. [PNG](disclosure/121-sad-knight.png) · [ImageGen prompts](disclosure/generation-prompts.txt) · [Larian column](https://aftermath.site/larian-ceo-ai-art-baldurs-gate-3-divinity/) |
 
 ## Continuing the series
 
