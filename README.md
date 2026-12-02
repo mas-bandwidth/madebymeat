@@ -54,7 +54,7 @@ Glenn chose the hammock poster and the first two *Off the clock* follow-ups. The
 | 107 | [Google’s not vegan?!](software-vegan/107-google-caught.jpg) | The [engine sommelier from #41](unity-purists/41-engine-sommelier.png) has been caught. [Portrait PNG](software-vegan/107-google-caught.png) · [Meetup version](software-vegan/107-google-milk-and-eggs.jpg) · [ImageGen prompts](software-vegan/generation-prompts.txt) |
 | 108 | [I write code ethically](software-vegan/108-i-write-code-ethically.jpg) | The indie developer in the black beret explains his coding ethics while copying a Stack Overflow answer. [PNG](software-vegan/108-i-write-code-ethically.png) · [ImageGen prompts](software-vegan/generation-prompts.txt) |
 | 109 | [I create games the ethical way](software-vegan/109-i-create-games-the-ethical-way.jpg) | The studio founder in the red fez collects a developer’s keycard under the launch banner. [PNG](software-vegan/109-i-create-games-the-ethical-way.png) · [ImageGen prompts](software-vegan/generation-prompts.txt) |
-| 110 | [AI generated code? OUTRAGE](compiler-output/110-outrage-ship-it.jpg) | Three angry game developers hold up cardboard protest signs. “Compiler generates code? SHIP IT” runs beneath them. [PNG](compiler-output/110-outrage-ship-it.png) · [ImageGen prompt](compiler-output/110-generation-prompt.txt) |
+| 110 | [AI generated code? OUTRAGE!](compiler-output/110-outrage-ship-it.jpg) | Three angry game developers hold up cardboard protest signs. “Compiler generates code? SHIP IT!” runs beneath them. [PNG](compiler-output/110-outrage-ship-it.png) · [ImageGen prompt](compiler-output/110-generation-prompt.txt) |
 
 ## Continuing the series
 
