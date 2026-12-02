@@ -1,0 +1,10 @@
+112-generated-code-quality
+References: supplied landscape programmer image and compiler-output/110-outrage-ship-it.png.
+Brand the supplied programmer image as one finished square MADE BY MEAT social card. Reference 1 is the actual artwork to edit. Retain the supplied photograph and its dry observational humor as faithfully as possible. Reference 2 is ONLY the brand template: ivory masthead, heavy black condensed sans, stacked black wordmark at upper left, full-bleed photograph, acid chartreuse punchline band. Do not borrow any people, signs or text from reference 2.
+Reformat reference 1 to square by using the caption bands above and below the existing wide photograph. Crop away the existing white caption in the dark space over the desk. Preserve the face on the left with his cheek resting on his hand and his wry glance toward camera, laptop in the centre showing syntax-colored JavaScript, the separate right monitor with assembly output, the warm light, desk and the </> mug. Keep both screen titles clearly readable as “// AI-generated code” on the laptop and “// Compiler output” on the monitor. Give these headings enough contrast and scale to be read when the image is shared on a phone. Keep the real-looking code arrangement, camera angle, pose and warm color grade as supplied. Minimize changes to the photograph; it's already the right joke.
+Set the original sentence exactly once, in this precise order. Across the upper warm ivory band place the small campaign wordmark stacked on three lines MADE / BY / MEAT at left and this black display headline beside it, in two flush-left lines if needed:
+AI has finally got
+programmers interested
+Across the footer, set this exact continuation in big bold black type on acid chartreuse, on a single line:
+in the quality of generated code.
+The lowercase “in” and final period matter; the two bands together should read exactly “AI has finally got programmers interested in the quality of generated code.” No quotation marks or added captions. Mind right and left safe margins, no clipping. One photograph. Square export.
