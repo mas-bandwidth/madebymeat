@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2382" height="2382" viewBox="0 0 2382 2382" role="img" aria-labelledby="poster-title poster-description">
   <title id="poster-title">Made by Meat — AI. In my tools?!</title>
-  <desc id="poster-description">One developer recoils as the other points to an editor dialog reading “About this game editor” and “Built with AI-assisted code.” The keyboard sparks. No vegan diet. No vegan superpowers.</desc>
+  <desc id="poster-description">One developer recoils as the other points to an editor dialog reading “About this game editor” and “Built with AI-assisted code.” The keyboard sparks. No vegan diet. No vegan powers.</desc>
   <rect width="2382" height="2382" fill="#fff4e4"/>
   <use xlink:href="#photograph"/>
   <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="2382" height="2382" viewBox="0 0 1254 1254">
@@ -139,7 +139,7 @@
 <g transform="translate(1108 8) scale(.25)"><g transform="translate(0.000000,344.000000) scale(0.100000,-0.100000)"><path d="M1425 3190 c-38 -5 -86 -13 -105 -19 -19 -6 -47 -11 -63 -11 -15 0 -53 -9 -84 -20 -32 -11 -66 -20 -78 -20 -11 -1 -38 -9 -60 -20 -22 -11 -44 -19 -48 -20 -10 0 -116 -47 -137 -61 -8 -5 -25 -13 -37 -19 -34 -14 -122 -77 -213 -151 -180 -146 -319 -344 -418 -594 -46 -114 -45 -116 37 -148 38 -15 72 -27 77 -27 5 -1 27 -9 49 -20 22 -11 46 -19 53 -20 7 0 34 -8 60 -19 54 -21 241 -92 322 -122 30 -11 75 -29 100 -39 25 -10 76 -29 114 -44 l70 -26 23 15 c13 9 23 20 23 27 0 88 183 327 290 380 270 132 579 -54 531 -318 -28 -152 -121 -263 -374 -453 -418 -312 -537 -539 -537 -1018 l0 -180 23 -9 c27 -11 902 -3 913 9 5 4 11 65 15 135 15 272 79 383 334 584 55 44 109 87 120 97 11 9 54 44 95 78 174 140 341 354 403 515 228 591 -76 1214 -698 1432 -254 89 -585 133 -800 106z" /></g></g><ellipse cx="1144.45" cy="110.8" rx="16.6" ry="15.9" />
 <path d="M1187.75 14.1H1219.4L1213.1 88.05H1192.9Z" /><ellipse cx="1202.25" cy="110.85" rx="16.7" ry="16.1" />
   </g>
-  <g id="exterior-type-panel" fill="#020200" role="img" aria-label="No vegan diet. No vegan superpowers.">
+  <g id="exterior-type-panel" fill="#020200" role="img" aria-label="No vegan diet. No vegan powers." transform="translate(81.599496 0)">
     <use xlink:href="#exterior-superpowers-inter850-4e" transform="matrix(0.03456 0 0 -0.03691 31.33369 1203)" />
     <use xlink:href="#exterior-superpowers-inter850-6f" transform="matrix(0.03247 0 0 -0.03558 83.82354 1202.27142)" />
     <use xlink:href="#exterior-superpowers-figtree950-76" transform="matrix(0.06897 0 0 -0.08 135.65517 1203)" />
@@ -159,18 +159,15 @@
     <use xlink:href="#exterior-superpowers-outfit750-67" transform="matrix(0.07198 0 0 -0.08084 674.56031 1202.21603)" />
     <use xlink:href="#exterior-superpowers-inter850-61" transform="matrix(0.03239 0 0 -0.03562 714.22526 1202.3246)" />
     <use xlink:href="#exterior-superpowers-inter850-6e" transform="matrix(0.03278 0 0 -0.03622 751.43594 1203)" />
-    <use xlink:href="#exterior-superpowers-inter850-73" transform="matrix(0.0289 0 0 -0.03558 804.30277 1202.27142)" />
-    <use xlink:href="#exterior-superpowers-inter850-75" transform="matrix(0.03187 0 0 -0.03534 835.53532 1202.5053)" />
-    <use xlink:href="#exterior-superpowers-inter850-70" transform="matrix(0.03251 0 0 -0.03613 874.46543 1202.89806)" />
-    <use xlink:href="#exterior-superpowers-inter850-65" transform="matrix(0.03164 0 0 -0.03558 914.8788 1202.27142)" />
-    <use xlink:href="#exterior-superpowers-inter850-72" transform="matrix(0.03273 0 0 -0.03621 951.44184 1203)" />
-    <use xlink:href="#exterior-superpowers-inter850-70" transform="matrix(0.03339 0 0 -0.03613 977.3699 1202.89806)" />
-    <use xlink:href="#exterior-superpowers-inter850-6f" transform="matrix(0.03334 0 0 -0.03558 1018.76471 1202.27142)" />
-    <use xlink:href="#exterior-superpowers-inter850-77" transform="matrix(0.0328 0 0 -0.03578 1056.78222 1203)" />
-    <use xlink:href="#exterior-superpowers-inter850-65" transform="matrix(0.03255 0 0 -0.03558 1111.81819 1202.27142)" />
-    <use xlink:href="#exterior-superpowers-inter850-72" transform="matrix(0.03409 0 0 -0.03621 1149.29358 1203)" />
-    <use xlink:href="#exterior-superpowers-inter850-73" transform="matrix(0.02984 0 0 -0.03558 1177.24802 1202.27142)" />
-    <use xlink:href="#exterior-superpowers-inter850-2e" transform="matrix(0.03798 0 0 -0.03849 1209.38871 1202.12698)" />
+    <g transform="translate(-175.307305 0)">
+      <use xlink:href="#exterior-superpowers-inter850-70" transform="matrix(0.03339 0 0 -0.03613 977.3699 1202.89806)" />
+      <use xlink:href="#exterior-superpowers-inter850-6f" transform="matrix(0.03334 0 0 -0.03558 1018.76471 1202.27142)" />
+      <use xlink:href="#exterior-superpowers-inter850-77" transform="matrix(0.0328 0 0 -0.03578 1056.78222 1203)" />
+      <use xlink:href="#exterior-superpowers-inter850-65" transform="matrix(0.03255 0 0 -0.03558 1111.81819 1202.27142)" />
+      <use xlink:href="#exterior-superpowers-inter850-72" transform="matrix(0.03409 0 0 -0.03621 1149.29358 1203)" />
+      <use xlink:href="#exterior-superpowers-inter850-73" transform="matrix(0.02984 0 0 -0.03558 1177.24802 1202.27142)" />
+      <use xlink:href="#exterior-superpowers-inter850-2e" transform="matrix(0.03798 0 0 -0.03849 1209.38871 1202.12698)" />
+    </g>
   </g>
 </svg>
   <defs>
