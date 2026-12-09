@@ -1,0 +1,13 @@
+# Made by Meat
+
+## Remastering a campaign image
+
+Generate ordinary campaign posters, including their text, using the original workflow. Use that quick pass to try fun ideas. When an image resonates and we choose to **remaster** it, use the steps below to produce a high-resolution image with crisp typography.
+
+- Start with the highest-resolution campaign original. Match the faces, expressions, composition, colors, and exact copy, including punctuation and line breaks.
+- When the photograph needs more detail, regenerate it with ImageGen using the original as the reference. If a full-frame render comes back too small, regenerate overlapping crops and align and blend them. Inspect the faces, hands, and joins at full size. Reuse an approved remastered photograph when the requested change is to the lettering.
+- Build the headline, MADE BY MEAT logo, and footer as vector text or smooth outlines. Match their weight, spacing, position, and background colors. Render the lettering directly at the final dimensions and inspect the edges at 100% for fuzziness and rings.
+- Deliver one lossless PNG in `masters/` at the requested filename and verify its pixel dimensions. Keep reusable vector artwork with the campaign source files.
+- Rowan publishes the finished remasters on [itsmadebymeat.com](https://itsmadebymeat.com/). The PNG in `masters/` is the file for that handoff.
+
+For an example, see the [Ethical Game Development vector source](software-vegan/109-i-create-games-the-ethical-way.svg) and its [2382 × 2382 PNG master](masters/ethical_game_development.png).
