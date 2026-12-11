@@ -11,7 +11,7 @@
 
 ---
 
-![Grug, fire invention good, but have you consider moral implications?](fire.png)
+![Grug, fire invention good, but have you considered moral implications?](fire.png)
 
 ![Writing is wrong. Remember in head like father, and his father before!](writing.png)
 
