@@ -2,7 +2,7 @@
 
 ## Layout
 
-`gamedev/masters/001`, `gamedev/masters/002`, … hold only the finished master images, numbered in their display order on itsmadebymeat.com. `caveman/masters/` is the same for the Caveman series (page 2). Everything else (drafts, alternates, sources, prompts, cut posters) lives under `gamedev/scratch/` or `caveman/scratch/`. See the README.
+`gamedev/masters/001`, `gamedev/masters/002`, … hold only the finished master images, numbered in their display order on itsmadebymeat.com. `caveman/masters/` is the same for the Caveman series (page 2), and `wombat/masters/` for the Fat Wombat series (page 3). Everything else (drafts, alternates, sources, prompts, cut posters) lives under `gamedev/scratch/` or `caveman/scratch/`. See the README.
 
 ## Remastering a campaign image
 

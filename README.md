@@ -8,6 +8,7 @@ Cartoons and humorous posters about AI in game development, published on [itsmad
 | --- | --- |
 | `gamedev/masters/001` … `gamedev/masters/024` | Page 1, the Made by Meat posters: one lossless master PNG per directory, and nothing else. |
 | `caveman/masters/001` … `caveman/masters/008` | Page 2, the Caveman series (a caveman who invented fire, by Stella and Glenn): one master per directory. |
+| `wombat/masters/001` … `wombat/masters/003` | Page 3, the Fat Wombat series (an Australian AI company's models, a parody): one master per directory. These are 1086 × 1448 portrait first cuts; high-resolution masters replace them in place, under the same names. |
 | `gamedev/scratch/` | Everything else from page 1: drafts, alternate generations, sources, SVGs, prompts, ZIPs, the full [poster catalog](gamedev/scratch/README.md) and the [campaign brief](gamedev/scratch/creative-brief.md). |
 | `gamedev/scratch/cut/` | Masters cut from the site (`still_think_ai_sucks.png`). |
 | `caveman/scratch/` | Everything else from the Caveman series: drafts, unselected panels and the original [selection list](caveman/scratch/SELECTION.md). |
@@ -30,4 +31,6 @@ Remastering steps are in [AGENTS.md](AGENTS.md).
 cd tools/mbm-publish && go run . -out /tmp/mbm-out ../../gamedev/masters/*/*.png
 ```
 
-It needs `oxipng` and libjpeg-turbo's `cjpeg` on the path. The site itself lives in `websites/madebymeat` of mas-bandwidth/sovereign, and is shipped with that repo's `web/run.sh --diff -e site=madebymeat`.
+It needs `oxipng` and libjpeg-turbo's `cjpeg` on the path. Every rung is at most the master's own width: a master is never upscaled, so the 1086 px Fat Wombat masters publish as 136, 272, 543 and 1086 px JPEGs, and a higher-resolution master dropped in later only needs publishing again.
+
+The site itself lives in `websites/madebymeat` of mas-bandwidth/sovereign, and is shipped with that repo's `web/run.sh --diff -e site=madebymeat`.
