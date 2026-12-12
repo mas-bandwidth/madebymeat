@@ -21,3 +21,13 @@ The three-digit directory numbers are the order the images appear on itsmadebyme
 - **Cut one:** `git mv` it to `scratch/cut/` and close the gap in the numbers.
 
 Remastering steps are in [AGENTS.md](AGENTS.md).
+
+## Publishing to itsmadebymeat.com
+
+`tools/mbm-publish` turns masters into the files the site serves: a losslessly recompressed PNG and four progressive JPEG sizes per master. It also prints the entries for the page's card lists in the order given:
+
+```
+cd tools/mbm-publish && go run . -out /tmp/mbm-out ../../masters/*/*.png
+```
+
+It needs `oxipng` and libjpeg-turbo's `cjpeg` on the path. The site itself lives in `websites/madebymeat` of mas-bandwidth/sovereign, and is shipped with that repo's `web/run.sh --diff -e site=madebymeat`.
