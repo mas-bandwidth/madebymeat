@@ -1,4 +1,4 @@
-// mbm-publish turns madebymeat masters (lossless PNGs from masters/ of
+// mbm-publish turns madebymeat masters (lossless PNGs from gamedev/masters/ of
 // github.com/mas-bandwidth/madebymeat) into the files itsmadebymeat.com
 // serves, the way sovereign PRs #51 and #52 made them:
 //
