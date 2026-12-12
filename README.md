@@ -11,6 +11,7 @@ Cartoons and humorous posters about AI in game development, published on [itsmad
 | `wombat/masters/001` … `wombat/masters/003` | Page 3, the Fat Wombat series (an Australian AI company's models, a parody): one master per directory. These are 1086 × 1448 portrait first cuts; high-resolution masters replace them in place, under the same names. |
 | `math/masters/001` | The Math series opens with [Post-GRH Megadrop!!](math/masters/001/post-grh-megadrop.png), a 4180 × 4180 lossless PNG. |
 | `sheer-will/masters/001` … `sheer-will/masters/003` | [Sheer Will](sheer-will/masters/) follows a crime boss explaining the antis to his AI. Display the three panels in order. |
+| `mentats/masters/001` … `mentats/masters/006` | [Mentats](mentats/scratch/README.md) pairs three portraits of Terence Tao with three of Cédric Villani. Each master is a 2382 × 2382 lossless PNG. |
 | `gamedev/scratch/` | Everything else from page 1: drafts, alternate generations, sources, SVGs, prompts, ZIPs, the full [poster catalog](gamedev/scratch/README.md) and the [campaign brief](gamedev/scratch/creative-brief.md). |
 | `gamedev/scratch/cut/` | Masters cut from the site (`still_think_ai_sucks.png`). |
 | `caveman/scratch/` | Everything else from the Caveman series: drafts, unselected panels and the original [selection list](caveman/scratch/SELECTION.md). |
