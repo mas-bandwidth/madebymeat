@@ -39,4 +39,4 @@ cd tools/mbm-publish && go run . -out /tmp/mbm-out ../../gamedev/masters/*/*.png
 
 It needs `oxipng` and libjpeg-turbo's `cjpeg` on the path. Every rung is at most the master's own width: a master is never upscaled, so the 1086 px Fat Wombat masters publish as 136, 272, 543 and 1086 px JPEGs, and a higher-resolution master dropped in later only needs publishing again.
 
-The site itself lives in `websites/madebymeat` of mas-bandwidth/sovereign, and is shipped with that repo's `web/run.sh --diff -e site=madebymeat`.
+The site itself lives in `websites/madebymeat` of mas-bandwidth/sovereign. Its pages and cards are one data file there, `pages.json`: adding a card or a series is the image files this tool writes, an entry in that file, and `go run .` in `websites/madebymeat-pages` (that folder's README has the steps). Nothing in the site's code is edited for content. It is shipped with that repo's `web/run.sh --diff -e site=madebymeat`.

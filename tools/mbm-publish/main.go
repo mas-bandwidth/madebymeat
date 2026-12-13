@@ -16,8 +16,9 @@
 //	mbm-publish -out <dir> master.png[=base] ...   (masters in display order)
 //	mbm-publish -same a.png b.png                  (pixel identity check only)
 //
-// It prints the sha256 of every output and, last, the SLIDES entries for
-// websites/madebymeat/index.html in the order given.
+// It prints the sha256 of every output and, last, the cards' entries for
+// the site's one data file, websites/madebymeat/pages.json, in the order
+// given: paste them into their page's "cards" and write each alt.
 package main
 
 import (
@@ -68,17 +69,21 @@ func main() {
 			die(tool + " not found on PATH")
 		}
 	}
+	if err := os.MkdirAll(*out, 0o755); err != nil {
+		fmt.Fprintln(os.Stderr, "mbm-publish:", err)
+		os.Exit(1)
+	}
 	var slides []string
 	for _, arg := range flag.Args() {
 		path, base, _ := strings.Cut(arg, "=")
 		if base == "" {
 			base = strings.ReplaceAll(strings.TrimSuffix(filepath.Base(path), ".png"), "_", "-")
 		}
-		w, h := publish(path, base, *out)
-		slides = append(slides, fmt.Sprintf("  { base: %q, alt: \"...\", width: %d, height: %d },", base, w, h))
+		publish(path, base, *out)
+		slides = append(slides, fmt.Sprintf("        { \"base\": %q, \"alt\": \"...\" }", base))
 	}
-	fmt.Println("SLIDES entries (write the alt text by hand):")
-	fmt.Println(strings.Join(slides, "\n"))
+	fmt.Println("pages.json card entries (write the alt text by hand; sizes are read from the masters):")
+	fmt.Println(strings.Join(slides, ",\n"))
 }
 
 func publish(master, base, out string) (int, int) {
