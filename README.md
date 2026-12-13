@@ -12,6 +12,7 @@ Cartoons and humorous posters about AI in game development, published on [itsmad
 | `math/masters/001` | The Math series opens with [Post-GRH Megadrop!!](math/masters/001/post-grh-megadrop.png), a 4180 × 4180 lossless PNG. |
 | `sheer-will/masters/001` … `sheer-will/masters/003` | [Sheer Will](sheer-will/masters/) follows a crime boss explaining the antis to his AI. Display the three panels in order. |
 | `mentats/masters/001` … `mentats/masters/006` | [Mentats](mentats/scratch/README.md) pairs three portraits of Terence Tao with three of Cédric Villani. Each master is a 2382 × 2382 lossless PNG. |
+| `books/masters/001` … `books/masters/007` | [Books](books/scratch/README.md) follows one red book across seven panels, from the library to the lunar footrace. Each master is a 2382 × 2382 lossless PNG. |
 | `gamedev/scratch/` | Everything else from page 1: drafts, alternate generations, sources, SVGs, prompts, ZIPs, the full [poster catalog](gamedev/scratch/README.md) and the [campaign brief](gamedev/scratch/creative-brief.md). |
 | `gamedev/scratch/cut/` | Masters cut from the site (`still_think_ai_sucks.png`). |
 | `caveman/scratch/` | Everything else from the Caveman series: drafts, unselected panels and the original [selection list](caveman/scratch/SELECTION.md). |
