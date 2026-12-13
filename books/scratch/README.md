@@ -9,8 +9,8 @@ Seven square panels, in reading order. The worn red book goes from the library t
 | [003](../masters/003/next-generation.png) | Or is it to speak your words to future generations? | [Original](approved/003-next-generation.png) | [Lettered SVG](sources/003-next-generation.svg) |
 | [004](../masters/004/live-on.png) | To live on in some way? | [Original](approved/004-live-on.png) | [Lettered SVG](sources/004-live-on.svg) |
 | [005](../masters/005/down-the-ages.png) | Passing on knowledge down the ages, beyond the span of one small life. | [Original](approved/005-down-the-ages.png) | [Lettered SVG](sources/005-down-the-ages.svg) |
-| [006](../masters/006/preservation.png) | Is training AI on copyrighted books really a moral crime? | [Original](approved/006-preservation.png) | [Lettered SVG](sources/006-preservation.svg) |
-| [007](../masters/007/progress.png) | Or just the natural extension of what those books were really created to do? | [Original](approved/007-progress.png) | [Lettered SVG](sources/007-progress.svg) |
+| [006](../masters/006/preservation.png) | So, is training AI on copyrighted books really a moral crime? | [Original](approved/006-preservation.png) | [Lettered SVG](sources/006-preservation.svg) |
+| [007](../masters/007/progress.png) | Or is it just the natural extension of what those books were really created to do? | [Original](approved/007-progress.png) | [Lettered SVG](sources/007-progress.svg) |
 
 ## Remasters
 
