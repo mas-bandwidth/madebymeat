@@ -6,11 +6,11 @@ Seven square panels, in reading order. The worn red book goes from the library t
 | --- | --- | --- | --- |
 | [001](../masters/001/library.png) | What is the purpose of a book? | [Original](approved/001-library.png) | [Lettered SVG](sources/001-library.svg) |
 | [002](../masters/002/rich-author.png) | Is it to make the author rich? | [Original](approved/002-rich-author.png) | [Lettered SVG](sources/002-rich-author.svg) |
-| [003](../masters/003/next-generation.png) | Or is it to speak your words on to the next generation? | [Original](approved/003-next-generation.png) | [Lettered SVG](sources/003-next-generation.svg) |
+| [003](../masters/003/next-generation.png) | Or is it to speak your words to future generations? | [Original](approved/003-next-generation.png) | [Lettered SVG](sources/003-next-generation.svg) |
 | [004](../masters/004/live-on.png) | To live on in some way? | [Original](approved/004-live-on.png) | [Lettered SVG](sources/004-live-on.svg) |
-| [005](../masters/005/down-the-ages.png) | Passing on knowledge down the ages, past the span of one small life. | [Original](approved/005-down-the-ages.png) | [Lettered SVG](sources/005-down-the-ages.svg) |
+| [005](../masters/005/down-the-ages.png) | Passing on knowledge down the ages, beyond the span of one small life. | [Original](approved/005-down-the-ages.png) | [Lettered SVG](sources/005-down-the-ages.svg) |
 | [006](../masters/006/preservation.png) | Is training AI on copyrighted books really a moral crime? | [Original](approved/006-preservation.png) | [Lettered SVG](sources/006-preservation.svg) |
-| [007](../masters/007/progress.png) | Or is it just the natural extension of what those books were really created to do? | [Original](approved/007-progress.png) | [Lettered SVG](sources/007-progress.svg) |
+| [007](../masters/007/progress.png) | Or just the natural extension of what those books were really created to do? | [Original](approved/007-progress.png) | [Lettered SVG](sources/007-progress.svg) |
 
 ## Remasters
 

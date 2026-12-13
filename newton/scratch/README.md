@@ -7,11 +7,11 @@ This single-panel comic follows [Books](../../books/scratch/README.md) on its ow
 The caption is a parody of Newton’s remark about standing on the shoulders of giants.
 
 > If I have seen further, it is because<br>
-> I stole a lot of books!
+> I stole knowledge from a lot of books!
 
 ## Remaster
 
-The 3573 × 2382 lossless PNG uses six overlapping detail passes from the built-in ImageGen tool. The original blue library scene anchors the color and composition. We traced the original white and yellow lettering, smoothed the contours and kept the two lines as separate vector groups in the SVG.
+The 3573 × 2382 lossless PNG uses six overlapping detail passes from the built-in ImageGen tool. The original blue library scene anchors the color and composition. The SVG keeps the original white setup line and the revised yellow punchline in separate vector groups. We used ImageGen to lay out the longer punchline, traced its lettering and placed it over the original remastered artwork.
 
 To export the complete frame from this directory, use librsvg.
 
