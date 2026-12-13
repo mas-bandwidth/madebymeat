@@ -10,7 +10,7 @@ Cartoons and humorous posters about AI in game development, published on [itsmad
 | `caveman/masters/001` … `caveman/masters/008` | Page 2, the Caveman series (a caveman who invented fire, by Stella and Glenn): one master per directory. |
 | `wombat/masters/001` … `wombat/masters/003` | Page 3, the Fat Wombat series (an Australian AI company's models, a parody): one master per directory. These are 1086 × 1448 portrait first cuts; high-resolution masters replace them in place, under the same names. |
 | `math/masters/001` | The Math series opens with [Post-GRH Megadrop!!](math/masters/001/post-grh-megadrop.png), a 4180 × 4180 lossless PNG. |
-| `sheer-will/masters/001` … `sheer-will/masters/003` | [Sheer Will](sheer-will/masters/) follows a crime boss explaining the antis to his AI. Display the three panels in order. |
+| `sheer-will/masters/001` … `sheer-will/masters/005` | [Sheer Will](sheer-will/masters/) follows a crime boss explaining the antis to his AI. Display the five panels in order. |
 | `mentats/masters/001` … `mentats/masters/006` | [Mentats](mentats/scratch/README.md) pairs three portraits of Terence Tao with three of Cédric Villani. Each master is a 2382 × 2382 lossless PNG. |
 | `books/masters/001` … `books/masters/007` | [Books](books/scratch/README.md) follows one red book across seven panels, from the library to the lunar footrace. Each master is a 2382 × 2382 lossless PNG. |
 | `newton/masters/001` | [Newton](newton/scratch/README.md) follows Books on a separate page. Its single landscape master is a 3573 × 2382 lossless PNG. |
